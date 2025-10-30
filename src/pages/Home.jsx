@@ -35,7 +35,7 @@ export default function Home() {
           <FeatureCard
             icon={<Brain size={36} className="text-rose-400" />}
             title="Smart Algorithms"
-            desc="Implements Dynamic, Greedy, and Backtracking Knapsack algorithms to find the best solutions."
+            desc="Implements Dynamic, Greedy Knapsack algorithms to find the best solutions."
           />
           <FeatureCard
             icon={<BarChart3 size={36} className="text-rose-400" />}
@@ -45,7 +45,7 @@ export default function Home() {
           <FeatureCard
             icon={<Rocket size={36} className="text-rose-400" />}
             title="Seamless Integration"
-            desc="Connected with Firebase and FastAPI for smooth data flow and scalability."
+            desc="Connected with FastAPI for smooth data flow and scalability."
           />
         </div>
       </section>
